@@ -5,10 +5,13 @@ Open-source dataset of realistic starting RAM requirements for **395+ Minecraft 
 ## Why This Dataset Exists
 Many generic hosting charts claim 4–6 GB is enough for 300-mod kitchen-sink packs. On Linux, JVM heap (`-Xmx`) + metaspace + native allocations + OS overhead routinely trigger **`Exit Code 137` (OOM killer)** during worldgen on undersized containers. These starting floors reflect real `/proc/meminfo` headroom.
 
-## Free Interactive Tools (No Signup)
+## Free Interactive Tools & Boot-Tested Lists (No Signup)
+- **Interactive 395+ Modpack Finder (filter by RAM & playstyle):** https://coalhosting.com/tools/modpack-finder
 - **Modpack RAM Calculator (any CurseForge / Modrinth pack):** https://coalhosting.com/minecraft-modpack-ram-calculator
-- **Will My Modpack Run on X GB?:** https://coalhosting.com/tools/will-my-modpack-run
-- **Compare Modpacks Side-by-Side:** https://coalhosting.com/tools/compare-modpacks
+- **Best Modpacks by RAM Tier:** [4 GB RAM](https://coalhosting.com/best-modpacks-for-4gb-ram) · [8 GB RAM](https://coalhosting.com/best-modpacks-for-8gb-ram) · [12–16 GB RAM](https://coalhosting.com/best-modpacks-for-12gb-ram) · [Lightweight](https://coalhosting.com/best-lightweight-minecraft-modpacks)
+- **Best Modpacks by Playstyle:** [RPG & Adventure](https://coalhosting.com/best-rpg-minecraft-modpacks) · [Tech & Create](https://coalhosting.com/best-tech-minecraft-modpacks) · [Kitchen-Sink](https://coalhosting.com/best-kitchen-sink-minecraft-modpacks) · [Skyblock](https://coalhosting.com/best-skyblock-minecraft-modpacks)
+- **Aikar JVM Flags & Startup Script Generator:** https://coalhosting.com/tools/aikar-flags-generator
+- **Minecraft Lag & TPS Optimizer:** https://coalhosting.com/tools/lag-fixer
 - **Minecraft Server Crash Doctor (paste `crash-report.txt`):** https://coalhosting.com/tools/crash-doctor
 - **Full Live Benchmarks:** https://coalhosting.com/benchmarks
 
