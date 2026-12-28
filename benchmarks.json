@@ -1,0 +1,3166 @@
+{
+  "updatedAt": "2026-12-28",
+  "source": "https://coalhosting.com/benchmarks",
+  "packs": [
+    {
+      "slug": "atm10",
+      "name": "All the Mods 10",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 16,
+      "url": "https://coalhosting.com/modpacks/atm10"
+    },
+    {
+      "slug": "ftb-stoneblock-3",
+      "name": "FTB StoneBlock 3",
+      "loader": "forge",
+      "mcVersion": "1.18.2",
+      "recommendedRamGb": 12,
+      "url": "https://coalhosting.com/modpacks/ftb-stoneblock-3"
+    },
+    {
+      "slug": "cobbleverse",
+      "name": "Cobbleverse",
+      "loader": "fabric",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/cobbleverse"
+    },
+    {
+      "slug": "parasites-100-days",
+      "name": "Parasites 100 Days",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/parasites-100-days"
+    },
+    {
+      "slug": "rlcraft",
+      "name": "RLCraft",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/rlcraft"
+    },
+    {
+      "slug": "deceasedcraft",
+      "name": "DeceasedCraft — Urban Zombie Apocalypse",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/deceasedcraft"
+    },
+    {
+      "slug": "better-mc-forge-bmc4",
+      "name": "Better MC [Forge] BMC4",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/better-mc-forge-bmc4"
+    },
+    {
+      "slug": "ciscos-medieval-rpg",
+      "name": "Cisco's Fantasy Medieval RPG [Ultimate]",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 12,
+      "url": "https://coalhosting.com/modpacks/ciscos-medieval-rpg"
+    },
+    {
+      "slug": "prominence-ii",
+      "name": "Prominence II: Hasturian Era",
+      "loader": "fabric",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/prominence-ii"
+    },
+    {
+      "slug": "ftb-stoneblock-4",
+      "name": "FTB StoneBlock 4",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/ftb-stoneblock-4"
+    },
+    {
+      "slug": "better-mc-neoforge-bmc5",
+      "name": "Better MC [NeoForge] BMC5",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/better-mc-neoforge-bmc5"
+    },
+    {
+      "slug": "dawncraft",
+      "name": "DawnCraft - An Adventure RPG",
+      "loader": "forge",
+      "mcVersion": "1.18.2",
+      "recommendedRamGb": 10,
+      "url": "https://coalhosting.com/modpacks/dawncraft"
+    },
+    {
+      "slug": "atm9",
+      "name": "All the Mods 9",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 10,
+      "url": "https://coalhosting.com/modpacks/atm9"
+    },
+    {
+      "slug": "atm9-sky",
+      "name": "All the Mods 9 - To the Sky",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/atm9-sky"
+    },
+    {
+      "slug": "create-astral",
+      "name": "Create: Astral",
+      "loader": "fabric",
+      "mcVersion": "1.18.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/create-astral"
+    },
+    {
+      "slug": "enigmatica-9",
+      "name": "Enigmatica 9",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/enigmatica-9"
+    },
+    {
+      "slug": "craft-to-exile-2",
+      "name": "Craft to Exile 2",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/craft-to-exile-2"
+    },
+    {
+      "slug": "cobblemon-islands",
+      "name": "Cobblemon Islands",
+      "loader": "fabric",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/cobblemon-islands"
+    },
+    {
+      "slug": "atm8",
+      "name": "All the Mods 8",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 10,
+      "url": "https://coalhosting.com/modpacks/atm8"
+    },
+    {
+      "slug": "rad2",
+      "name": "Roguelike Adventures and Dungeons 2",
+      "loader": "forge",
+      "mcVersion": "1.16.5",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/rad2"
+    },
+    {
+      "slug": "create-perfect-world",
+      "name": "Create: Perfect World",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/create-perfect-world"
+    },
+    {
+      "slug": "skyfactory-5",
+      "name": "SkyFactory 5",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/skyfactory-5"
+    },
+    {
+      "slug": "sevtech-ages",
+      "name": "SevTech: Ages",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/sevtech-ages"
+    },
+    {
+      "slug": "valhelsia-6",
+      "name": "Valhelsia 6",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/valhelsia-6"
+    },
+    {
+      "slug": "atm6",
+      "name": "All the Mods 6",
+      "loader": "forge",
+      "mcVersion": "1.16.5",
+      "recommendedRamGb": 10,
+      "url": "https://coalhosting.com/modpacks/atm6"
+    },
+    {
+      "slug": "ftb-ultimate-reloaded",
+      "name": "FTB Ultimate Reloaded",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/ftb-ultimate-reloaded"
+    },
+    {
+      "slug": "life-in-the-village-3",
+      "name": "Life in the Village 3",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/life-in-the-village-3"
+    },
+    {
+      "slug": "vault-hunters",
+      "name": "Vault Hunters Third Edition",
+      "loader": "forge",
+      "mcVersion": "1.18.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/vault-hunters"
+    },
+    {
+      "slug": "create-above-and-beyond",
+      "name": "Create: Above and Beyond",
+      "loader": "forge",
+      "mcVersion": "1.16.5",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/create-above-and-beyond"
+    },
+    {
+      "slug": "ftb-direwolf20-season-14",
+      "name": "FTB Presents: Direwolf20 - Season 14",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/ftb-direwolf20-season-14"
+    },
+    {
+      "slug": "medieval-mc-forge",
+      "name": "Medieval MC [FORGE]",
+      "loader": "forge",
+      "mcVersion": "1.18.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/medieval-mc-forge"
+    },
+    {
+      "slug": "skyfactory-4",
+      "name": "SkyFactory 4",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/skyfactory-4"
+    },
+    {
+      "slug": "better-mc-fabric",
+      "name": "Better MC [FABRIC] BMC3",
+      "loader": "fabric",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/better-mc-fabric"
+    },
+    {
+      "slug": "enigmatica-2-expert",
+      "name": "Enigmatica 2: Expert",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/enigmatica-2-expert"
+    },
+    {
+      "slug": "project-ozone-3",
+      "name": "Project Ozone 3: A New Way Forward",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 16,
+      "url": "https://coalhosting.com/modpacks/project-ozone-3"
+    },
+    {
+      "slug": "nomifactory",
+      "name": "Nomifactory (CEu)",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/nomifactory"
+    },
+    {
+      "slug": "atm7-sky",
+      "name": "All the Mods 7 - To the Sky",
+      "loader": "forge",
+      "mcVersion": "1.18.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/atm7-sky"
+    },
+    {
+      "slug": "oceanblock",
+      "name": "FTB OceanBlock",
+      "loader": "forge",
+      "mcVersion": "1.16.5",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/oceanblock"
+    },
+    {
+      "slug": "sevtech-ages-sky",
+      "name": "SevTech: Ages of the Sky",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/sevtech-ages-sky"
+    },
+    {
+      "slug": "ftb-revelation",
+      "name": "FTB Revelation",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/ftb-revelation"
+    },
+    {
+      "slug": "ragnamod-vi",
+      "name": "Ragnamod VI",
+      "loader": "forge",
+      "mcVersion": "1.18.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/ragnamod-vi"
+    },
+    {
+      "slug": "atm6-sky",
+      "name": "All the Mods 6 - To the Sky",
+      "loader": "forge",
+      "mcVersion": "1.16.5",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/atm6-sky"
+    },
+    {
+      "slug": "ftb-stoneblock-2",
+      "name": "FTB StoneBlock 2",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/ftb-stoneblock-2"
+    },
+    {
+      "slug": "dungeons-dragons-space-shuttles",
+      "name": "Dungeons, Dragons and Space Shuttles",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/dungeons-dragons-space-shuttles"
+    },
+    {
+      "slug": "project-ozone-lite",
+      "name": "Project Ozone Lite",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/project-ozone-lite"
+    },
+    {
+      "slug": "better-adventures-plus",
+      "name": "Better Adventures+",
+      "loader": "fabric",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/better-adventures-plus"
+    },
+    {
+      "slug": "compact-claustrophobia",
+      "name": "Compact Claustrophobia",
+      "loader": "neoforge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/compact-claustrophobia"
+    },
+    {
+      "slug": "hexxit-updated",
+      "name": "Hexxit Updated",
+      "loader": "forge",
+      "mcVersion": "1.16.5",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/hexxit-updated"
+    },
+    {
+      "slug": "modern-skyblock-3",
+      "name": "Modern Skyblock 3: Departed",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/modern-skyblock-3"
+    },
+    {
+      "slug": "valhelsia-3",
+      "name": "Valhelsia 3",
+      "loader": "forge",
+      "mcVersion": "1.16.5",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/valhelsia-3"
+    },
+    {
+      "slug": "craftoria",
+      "name": "Craftoria",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 10,
+      "url": "https://coalhosting.com/modpacks/craftoria"
+    },
+    {
+      "slug": "atm11",
+      "name": "All the Mods 11",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 12,
+      "url": "https://coalhosting.com/modpacks/atm11"
+    },
+    {
+      "slug": "ftb-builders-paradise",
+      "name": "FTB Builders Paradise",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/ftb-builders-paradise"
+    },
+    {
+      "slug": "ftb-stoneblock",
+      "name": "FTB StoneBlock",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/ftb-stoneblock"
+    },
+    {
+      "slug": "create-arcane-engineering",
+      "name": "Create: Arcane Engineering",
+      "loader": "forge",
+      "mcVersion": "1.18.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/create-arcane-engineering"
+    },
+    {
+      "slug": "crazy-craft-updated",
+      "name": "Crazy Craft Updated",
+      "loader": "forge",
+      "mcVersion": "1.16.5",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/crazy-craft-updated"
+    },
+    {
+      "slug": "mc-eternal",
+      "name": "MC Eternal",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 10,
+      "url": "https://coalhosting.com/modpacks/mc-eternal"
+    },
+    {
+      "slug": "ftb-oceanblock-2",
+      "name": "FTB OceanBlock 2",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/ftb-oceanblock-2"
+    },
+    {
+      "slug": "mc-eternal-2",
+      "name": "MC Eternal 2",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 10,
+      "url": "https://coalhosting.com/modpacks/mc-eternal-2"
+    },
+    {
+      "slug": "prominence-classic",
+      "name": "Prominence II RPG: Classic Mode",
+      "loader": "neoforge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/prominence-classic"
+    },
+    {
+      "slug": "techopolis-3",
+      "name": "Techopolis 3",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/techopolis-3"
+    },
+    {
+      "slug": "stacia-2-expert",
+      "name": "Stacia 2 Expert",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 10,
+      "url": "https://coalhosting.com/modpacks/stacia-2-expert"
+    },
+    {
+      "slug": "valhelsia-enhanced-vanilla",
+      "name": "Valhelsia: Enhanced Vanilla",
+      "loader": "fabric",
+      "mcVersion": "1.18.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/valhelsia-enhanced-vanilla"
+    },
+    {
+      "slug": "ftb-horizons-iii",
+      "name": "FTB Horizons III",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/ftb-horizons-iii"
+    },
+    {
+      "slug": "enigmatica-10",
+      "name": "Enigmatica 10",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/enigmatica-10"
+    },
+    {
+      "slug": "beyond-cosmo",
+      "name": "Beyond Cosmo",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/beyond-cosmo"
+    },
+    {
+      "slug": "ftb-interactions",
+      "name": "FTB Interactions",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/ftb-interactions"
+    },
+    {
+      "slug": "mc-eternal-lite",
+      "name": "MC Eternal Lite",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/mc-eternal-lite"
+    },
+    {
+      "slug": "darkrpg-fabric",
+      "name": "DarkRPG (Fabric)",
+      "loader": "fabric",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/darkrpg-fabric"
+    },
+    {
+      "slug": "darkrpg-forge",
+      "name": "DarkRPG (Forge)",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/darkrpg-forge"
+    },
+    {
+      "slug": "tekkit-classic-reloaded",
+      "name": "Tekkit Classic Reloaded",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/tekkit-classic-reloaded"
+    },
+    {
+      "slug": "bigchadguys-plus",
+      "name": "BigChadGuys Plus (w/ Cobblemon!)",
+      "loader": "fabric",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/bigchadguys-plus"
+    },
+    {
+      "slug": "enigmatica-2-expert-extended",
+      "name": "Enigmatica 2: Expert - Extended",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/enigmatica-2-expert-extended"
+    },
+    {
+      "slug": "ftb-academy",
+      "name": "FTB Academy",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 3,
+      "url": "https://coalhosting.com/modpacks/ftb-academy"
+    },
+    {
+      "slug": "crackpack-3",
+      "name": "Crackpack 3",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/crackpack-3"
+    },
+    {
+      "slug": "dreamcraft",
+      "name": "Dreamcraft [FABRIC]",
+      "loader": "fabric",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/dreamcraft"
+    },
+    {
+      "slug": "ftb-pyramid-reborn",
+      "name": "FTB Pyramid Reborn 3.0",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/ftb-pyramid-reborn"
+    },
+    {
+      "slug": "ftb-continuum",
+      "name": "FTB Continuum",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/ftb-continuum"
+    },
+    {
+      "slug": "omnifactory",
+      "name": "Omnifactory",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/omnifactory"
+    },
+    {
+      "slug": "superior-rpg",
+      "name": "SUPERIOR - RPG",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/superior-rpg"
+    },
+    {
+      "slug": "atm7",
+      "name": "All the Mods 7 - ATM7",
+      "loader": "forge",
+      "mcVersion": "1.18.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/atm7"
+    },
+    {
+      "slug": "ragnamod-vii",
+      "name": "Ragnamod VII",
+      "loader": "forge",
+      "mcVersion": "1.18.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/ragnamod-vii"
+    },
+    {
+      "slug": "divine-journey-2",
+      "name": "Divine Journey 2",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/divine-journey-2"
+    },
+    {
+      "slug": "create-chronicles-endventure",
+      "name": "Create Chronicles: The Endventure",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/create-chronicles-endventure"
+    },
+    {
+      "slug": "seablock-rustic-waters",
+      "name": "Seablock: Rustic Waters",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/seablock-rustic-waters"
+    },
+    {
+      "slug": "project-architect-2",
+      "name": "Project Architect 2",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/project-architect-2"
+    },
+    {
+      "slug": "beyond-ascension",
+      "name": "Beyond Ascension",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/beyond-ascension"
+    },
+    {
+      "slug": "enigmatica-2-expert-skyblock",
+      "name": "Enigmatica 2: Expert Skyblock",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/enigmatica-2-expert-skyblock"
+    },
+    {
+      "slug": "otherworld-dnd",
+      "name": "Otherworld [Dungeons & Dragons]",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/otherworld-dnd"
+    },
+    {
+      "slug": "society-sunlit-valley",
+      "name": "Society: Sunlit Valley",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 4,
+      "url": "https://coalhosting.com/modpacks/society-sunlit-valley"
+    },
+    {
+      "slug": "create-a-colony",
+      "name": "Create'a Colony",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/create-a-colony"
+    },
+    {
+      "slug": "techopolis-2",
+      "name": "Techopolis 2",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/techopolis-2"
+    },
+    {
+      "slug": "cursed-walking",
+      "name": "Cursed Walking - A Modern Zombie Apocalypse",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/cursed-walking"
+    },
+    {
+      "slug": "create-perfect-world-2",
+      "name": "Create: Perfect World 2",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/create-perfect-world-2"
+    },
+    {
+      "slug": "rad3",
+      "name": "Roguelike Adventures and Dungeons 3",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/rad3"
+    },
+    {
+      "slug": "prehistoric-world",
+      "name": "Prehistoric World",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/prehistoric-world"
+    },
+    {
+      "slug": "soulrend",
+      "name": "Soulrend - Dark Fantasy RPG Soulslike",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/soulrend"
+    },
+    {
+      "slug": "create-mekanism-sky-2",
+      "name": "Create 2 Mekanism: Sky Edition 2",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/create-mekanism-sky-2"
+    },
+    {
+      "slug": "medieval-mc-fabric",
+      "name": "Medieval MC [FABRIC] MMC1",
+      "loader": "fabric",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/medieval-mc-fabric"
+    },
+    {
+      "slug": "jurassic-world-reborn-2",
+      "name": "Jurassic World Reborn II",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/jurassic-world-reborn-2"
+    },
+    {
+      "slug": "all-the-magic-spellbound",
+      "name": "All the Magic Spellbound",
+      "loader": "forge",
+      "mcVersion": "1.16.5",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/all-the-magic-spellbound"
+    },
+    {
+      "slug": "create-chronicles-bosses",
+      "name": "Create Chronicles: Bosses and Beyond",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/create-chronicles-bosses"
+    },
+    {
+      "slug": "antimatter-chemistry",
+      "name": "Antimatter Chemistry",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/antimatter-chemistry"
+    },
+    {
+      "slug": "dread",
+      "name": "DREAD - A Horror Survival Pack",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/dread"
+    },
+    {
+      "slug": "enigmatica-2",
+      "name": "Enigmatica 2 - E2",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/enigmatica-2"
+    },
+    {
+      "slug": "enigmatica-6",
+      "name": "Enigmatica 6 - E6",
+      "loader": "forge",
+      "mcVersion": "1.16.5",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/enigmatica-6"
+    },
+    {
+      "slug": "enigmatica-9-expert",
+      "name": "Enigmatica 9: Expert",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/enigmatica-9-expert"
+    },
+    {
+      "slug": "atm-volcano-block",
+      "name": "All the Mods: Volcano Block",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/atm-volcano-block"
+    },
+    {
+      "slug": "rlcraft-dregora",
+      "name": "RLCraft Dregora",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/rlcraft-dregora"
+    },
+    {
+      "slug": "better-mc-skyblock",
+      "name": "Better MC Skyblock [BMCS]",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/better-mc-skyblock"
+    },
+    {
+      "slug": "cobblemon-official",
+      "name": "Cobblemon Official Modpack [Fabric]",
+      "loader": "fabric",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 4,
+      "url": "https://coalhosting.com/modpacks/cobblemon-official"
+    },
+    {
+      "slug": "cabin",
+      "name": "CABIN: Create Above & Beyond In Newer",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/cabin"
+    },
+    {
+      "slug": "life-in-the-village-4",
+      "name": "Life in the village 4",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/life-in-the-village-4"
+    },
+    {
+      "slug": "rad",
+      "name": "Roguelike Adventures and Dungeons",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/rad"
+    },
+    {
+      "slug": "ftb-sky-odyssey",
+      "name": "FTB Sky Odyssey",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/ftb-sky-odyssey"
+    },
+    {
+      "slug": "ftb-skies-2",
+      "name": "FTB Skies 2",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/ftb-skies-2"
+    },
+    {
+      "slug": "atm10-sky",
+      "name": "All the Mods 10: To the Sky",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/atm10-sky"
+    },
+    {
+      "slug": "medieval-mc-neoforge",
+      "name": "Medieval MC [NeoForge] MMC5",
+      "loader": "neoforge",
+      "mcVersion": "1.21",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/medieval-mc-neoforge"
+    },
+    {
+      "slug": "ftb-direwolf20-1-12",
+      "name": "FTB Presents Direwolf20 1.12",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/ftb-direwolf20-1-12"
+    },
+    {
+      "slug": "homestead",
+      "name": "Homestead - A Cozy Survival Experience",
+      "loader": "fabric",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/homestead"
+    },
+    {
+      "slug": "all-in-one-oneblock",
+      "name": "All in One [Modded One Block]",
+      "loader": "forge",
+      "mcVersion": "1.16.5",
+      "recommendedRamGb": 12,
+      "url": "https://coalhosting.com/modpacks/all-in-one-oneblock"
+    },
+    {
+      "slug": "cave-horror-project",
+      "name": "Cave Horror Project",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/cave-horror-project"
+    },
+    {
+      "slug": "beyond-depth",
+      "name": "Beyond Depth",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/beyond-depth"
+    },
+    {
+      "slug": "nightfallcraft",
+      "name": "NightfallCraft - The Casket of Reveries",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/nightfallcraft"
+    },
+    {
+      "slug": "dungeon-heroes",
+      "name": "Dungeon Heroes (RPG Series)",
+      "loader": "fabric",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/dungeon-heroes"
+    },
+    {
+      "slug": "skyfactory-3",
+      "name": "FTB Presents SkyFactory 3",
+      "loader": "forge",
+      "mcVersion": "1.10.2",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/skyfactory-3"
+    },
+    {
+      "slug": "fear-nightfall",
+      "name": "Fear Nightfall: Remains of Chaos",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/fear-nightfall"
+    },
+    {
+      "slug": "solo-leveling-reawakening",
+      "name": "Solo Leveling - Reawakening",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/solo-leveling-reawakening"
+    },
+    {
+      "slug": "insanecraft",
+      "name": "InsaneCraft Modpack",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/insanecraft"
+    },
+    {
+      "slug": "fantasy-mc-fabric",
+      "name": "Fantasy MC Fabric",
+      "loader": "fabric",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/fantasy-mc-fabric"
+    },
+    {
+      "slug": "integrated-mc",
+      "name": "Integrated MC",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/integrated-mc"
+    },
+    {
+      "slug": "mustard-virus",
+      "name": "Mustard Virus by Forge Labs",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/mustard-virus"
+    },
+    {
+      "slug": "steampunk-lps",
+      "name": "SteamPunk [LPS]",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/steampunk-lps"
+    },
+    {
+      "slug": "demon-slayer-kimetsu",
+      "name": "Kimetsu no Yaiba (Demon-Slayer) ModPack",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/demon-slayer-kimetsu"
+    },
+    {
+      "slug": "mineshafts-and-monsters",
+      "name": "Mineshafts & Monsters",
+      "loader": "forge",
+      "mcVersion": "1.16.5",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/mineshafts-and-monsters"
+    },
+    {
+      "slug": "star-technology",
+      "name": "Star Technology",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/star-technology"
+    },
+    {
+      "slug": "legendary-edition",
+      "name": "Legendary Edition",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/legendary-edition"
+    },
+    {
+      "slug": "atm9-no-frills",
+      "name": "All the Mods 9 - No Frills",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/atm9-no-frills"
+    },
+    {
+      "slug": "minecolonies-official",
+      "name": "MineColonies Official",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/minecolonies-official"
+    },
+    {
+      "slug": "shattered-ring",
+      "name": "Shattered Ring",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/shattered-ring"
+    },
+    {
+      "slug": "farming-valley",
+      "name": "Farming Valley",
+      "loader": "forge",
+      "mcVersion": "1.10.2",
+      "recommendedRamGb": 4,
+      "url": "https://coalhosting.com/modpacks/farming-valley"
+    },
+    {
+      "slug": "terrafirmagreg-modern",
+      "name": "TerraFirmaGreg-Modern",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/terrafirmagreg-modern"
+    },
+    {
+      "slug": "cottage-witch",
+      "name": "Cottage Witch",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/cottage-witch"
+    },
+    {
+      "slug": "better-mc-fabric-bmc1",
+      "name": "Better MC [FABRIC] BMC1",
+      "loader": "fabric",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 4,
+      "url": "https://coalhosting.com/modpacks/better-mc-fabric-bmc1"
+    },
+    {
+      "slug": "better-mc-fabric-bmc2",
+      "name": "Better MC [FABRIC] BMC2",
+      "loader": "fabric",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 4,
+      "url": "https://coalhosting.com/modpacks/better-mc-fabric-bmc2"
+    },
+    {
+      "slug": "universio",
+      "name": "UniversIO",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/universio"
+    },
+    {
+      "slug": "better-mc-forge-bmc1",
+      "name": "Better MC [FORGE] BMC1",
+      "loader": "forge",
+      "mcVersion": "1.16.5",
+      "recommendedRamGb": 4,
+      "url": "https://coalhosting.com/modpacks/better-mc-forge-bmc1"
+    },
+    {
+      "slug": "rebirth-of-the-night",
+      "name": "Rebirth of the Night",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/rebirth-of-the-night"
+    },
+    {
+      "slug": "the-fog",
+      "name": "The Fog - A Horror Experience",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/the-fog"
+    },
+    {
+      "slug": "skyfactory-one",
+      "name": "SkyFactory One",
+      "loader": "forge",
+      "mcVersion": "1.16.5",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/skyfactory-one"
+    },
+    {
+      "slug": "vault-hunters-2",
+      "name": "Vault Hunters Official Modpack (Second Edition)",
+      "loader": "forge",
+      "mcVersion": "1.16.5",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/vault-hunters-2"
+    },
+    {
+      "slug": "winter-zombies",
+      "name": "Winter Zombies by Forge Labs",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/winter-zombies"
+    },
+    {
+      "slug": "world-of-dragons",
+      "name": "World of Dragons",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/world-of-dragons"
+    },
+    {
+      "slug": "pokehaan-craft-2",
+      "name": "Pokehaan Craft 2",
+      "loader": "forge",
+      "mcVersion": "1.16.5",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/pokehaan-craft-2"
+    },
+    {
+      "slug": "chosens-modded-adventure",
+      "name": "Chosen's Modded Adventure",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/chosens-modded-adventure"
+    },
+    {
+      "slug": "life-in-the-village",
+      "name": "Life in the village",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/life-in-the-village"
+    },
+    {
+      "slug": "nomifactory-ceu",
+      "name": "Nomifactory CEu",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/nomifactory-ceu"
+    },
+    {
+      "slug": "infernal-origins",
+      "name": "Infernal Origins",
+      "loader": "forge",
+      "mcVersion": "1.16.5",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/infernal-origins"
+    },
+    {
+      "slug": "create-live_4",
+      "name": "Create Live 4",
+      "loader": "fabric",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/create-live_4"
+    },
+    {
+      "slug": "liminal-industries",
+      "name": "Liminal Industries",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/liminal-industries"
+    },
+    {
+      "slug": "all-of-fabric-5",
+      "name": "All of Fabric 5 - AOF5",
+      "loader": "fabric",
+      "mcVersion": "1.18.2",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/all-of-fabric-5"
+    },
+    {
+      "slug": "all-of-fabric-7",
+      "name": "All of Fabric 7 - AOF7",
+      "loader": "fabric",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/all-of-fabric-7"
+    },
+    {
+      "slug": "crucial-2",
+      "name": "Crucial 2 - The Refresh Update",
+      "loader": "forge",
+      "mcVersion": "1.16.5",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/crucial-2"
+    },
+    {
+      "slug": "another-quality-modpack-2",
+      "name": "Another Quality Modpack 2 - AQM2",
+      "loader": "fabric",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/another-quality-modpack-2"
+    },
+    {
+      "slug": "createa-colony",
+      "name": "Create'a Colony",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/createa-colony"
+    },
+    {
+      "slug": "fxnt-create",
+      "name": "FXNT Create",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/fxnt-create"
+    },
+    {
+      "slug": "monumental-experience",
+      "name": "Monumental Experience",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/monumental-experience"
+    },
+    {
+      "slug": "medieval-mc-fabric-mmc3",
+      "name": "Medieval MC [FABRIC] MMC3",
+      "loader": "fabric",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/medieval-mc-fabric-mmc3"
+    },
+    {
+      "slug": "monifactory",
+      "name": "Monifactory",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/monifactory"
+    },
+    {
+      "slug": "the-ancient-dawn",
+      "name": "The Ancient Dawn - Prehistoric Journey",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/the-ancient-dawn"
+    },
+    {
+      "slug": "dreamcraft-new",
+      "name": "Dreamcraft [FABRIC]",
+      "loader": "fabric",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/dreamcraft-new"
+    },
+    {
+      "slug": "desertopolis",
+      "name": "Desertopolis",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/desertopolis"
+    },
+    {
+      "slug": "mechanical-mastery",
+      "name": "Mechanical Mastery",
+      "loader": "forge",
+      "mcVersion": "1.18.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/mechanical-mastery"
+    },
+    {
+      "slug": "ancient-kingdoms-3",
+      "name": "Ancient Kingdoms 3",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/ancient-kingdoms-3"
+    },
+    {
+      "slug": "medieval-mc-mmc5",
+      "name": "Medieval MC [NEOFORGE] MMC5",
+      "loader": "neoforge",
+      "mcVersion": "1.21",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/medieval-mc-mmc5"
+    },
+    {
+      "slug": "sneaks-rpg-pack",
+      "name": "Sneak's RPG Pack",
+      "loader": "forge",
+      "mcVersion": "1.18.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/sneaks-rpg-pack"
+    },
+    {
+      "slug": "horrorland",
+      "name": "Horrorland",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/horrorland"
+    },
+    {
+      "slug": "create-on-a-potato",
+      "name": "Create on a Potato PC: Ultimate",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 4,
+      "url": "https://coalhosting.com/modpacks/create-on-a-potato"
+    },
+    {
+      "slug": "prominence-1-rpg",
+      "name": "Prominence™ I (Legacy)",
+      "loader": "fabric",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/prominence-1-rpg"
+    },
+    {
+      "slug": "all-the-mods-gravitas2",
+      "name": "All The Mods - Gravitas²",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/all-the-mods-gravitas2"
+    },
+    {
+      "slug": "desolate-planet",
+      "name": "Desolate Planet - A Crash Landing Remake",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/desolate-planet"
+    },
+    {
+      "slug": "vampirism-co",
+      "name": "Vampirism.co",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/vampirism-co"
+    },
+    {
+      "slug": "auto-terrafirmacraft-tfc-create",
+      "name": "Auto-TerraFirmaCraft (TFC + Create)",
+      "loader": "forge",
+      "mcVersion": "1.18.2",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/auto-terrafirmacraft-tfc-create"
+    },
+    {
+      "slug": "enigmatica9",
+      "name": "Enigmatica 9 - E9",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/enigmatica9"
+    },
+    {
+      "slug": "farming-crossing-4",
+      "name": "Farming Crossing 4",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/farming-crossing-4"
+    },
+    {
+      "slug": "all-the-magic-arcana",
+      "name": "All the Magic - Arcana",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/all-the-magic-arcana"
+    },
+    {
+      "slug": "dragoncraft",
+      "name": "Dragoncraft",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/dragoncraft"
+    },
+    {
+      "slug": "submerged-2",
+      "name": "Seaopolis Submerged 2",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/submerged-2"
+    },
+    {
+      "slug": "enigmatica10",
+      "name": "Enigmatica 10 - E10",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/enigmatica10"
+    },
+    {
+      "slug": "guild-adventures",
+      "name": "Guild Adventures",
+      "loader": "fabric",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/guild-adventures"
+    },
+    {
+      "slug": "a-shattered-prophecy",
+      "name": "A Shattered Prophecy (The Broken Script)",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/a-shattered-prophecy"
+    },
+    {
+      "slug": "fabricated-frontiers",
+      "name": "Fabri's Frontiers",
+      "loader": "fabric",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/fabricated-frontiers"
+    },
+    {
+      "slug": "terrafirma-rebirth",
+      "name": "TerraFirma: Rebirth",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/terrafirma-rebirth"
+    },
+    {
+      "slug": "moderncraft-distant-horizons",
+      "name": "ModernCraft (Distant Horizons)",
+      "loader": "fabric",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/moderncraft-distant-horizons"
+    },
+    {
+      "slug": "create-and-guns",
+      "name": "Create and Guns",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/create-and-guns"
+    },
+    {
+      "slug": "better-dawncraft-a-community-modpack-patch",
+      "name": "Better DawnCraft",
+      "loader": "forge",
+      "mcVersion": "1.18.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/better-dawncraft-a-community-modpack-patch"
+    },
+    {
+      "slug": "sculk-horde-survival-a-multiverse-adventure",
+      "name": "Sculk Horde Survival",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/sculk-horde-survival-a-multiverse-adventure"
+    },
+    {
+      "slug": "rpg-and-origins",
+      "name": "RPG Origins - Origins & RPG | QUESTS",
+      "loader": "fabric",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/rpg-and-origins"
+    },
+    {
+      "slug": "verdant-idea",
+      "name": "Verdant Idea",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/verdant-idea"
+    },
+    {
+      "slug": "iwn",
+      "name": "Immersed With Nature",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/iwn"
+    },
+    {
+      "slug": "mastering-magic",
+      "name": "Mastering Magic",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/mastering-magic"
+    },
+    {
+      "slug": "restlesshorizons",
+      "name": "Restless Horizons",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/restlesshorizons"
+    },
+    {
+      "slug": "prey-beta",
+      "name": "Prey: An Expansive RPG Nightmare",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/prey-beta"
+    },
+    {
+      "slug": "the-best-of-twilight-forest",
+      "name": "The Best of Twilight Forest",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/the-best-of-twilight-forest"
+    },
+    {
+      "slug": "kingdoms-and-colonies-collection",
+      "name": "Kingdoms and Colonies Rebirth",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/kingdoms-and-colonies-collection"
+    },
+    {
+      "slug": "luvstars-fairycore",
+      "name": "Luvstar's Fairycore",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/luvstars-fairycore"
+    },
+    {
+      "slug": "society-sunlit-cobblemon",
+      "name": "Society: Sunlit Cobblemon",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/society-sunlit-cobblemon"
+    },
+    {
+      "slug": "the-botanists-journey",
+      "name": "The Botanist's Journey",
+      "loader": "fabric",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/the-botanists-journey"
+    },
+    {
+      "slug": "create-superflat-survival",
+      "name": "Create: Superflat Survival",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/create-superflat-survival"
+    },
+    {
+      "slug": "create-live-6",
+      "name": "Create Live 6",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/create-live-6"
+    },
+    {
+      "slug": "skyward-colonies",
+      "name": "Skyward Colonies",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/skyward-colonies"
+    },
+    {
+      "slug": "marvins-minecolony-pack",
+      "name": "Marvins Minecolony Pack",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/marvins-minecolony-pack"
+    },
+    {
+      "slug": "fear-the-mist",
+      "name": "Fear The Mist",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/fear-the-mist"
+    },
+    {
+      "slug": "little-bit-large",
+      "name": "Little Bit Large",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/little-bit-large"
+    },
+    {
+      "slug": "horror-craft-a-horror-experience",
+      "name": "Horror Craft",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/horror-craft-a-horror-experience"
+    },
+    {
+      "slug": "all-the-forge",
+      "name": "All The Forge",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/all-the-forge"
+    },
+    {
+      "slug": "conquest-of-dragons",
+      "name": "Conquest of Dragons",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/conquest-of-dragons"
+    },
+    {
+      "slug": "the-legend-of-2900",
+      "name": "The Legend Of 2900",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/the-legend-of-2900"
+    },
+    {
+      "slug": "chosens-modded-adventure-chunk-by-chunk",
+      "name": "Chosen's Modded Adventure: Chunk by Chunk",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/chosens-modded-adventure-chunk-by-chunk"
+    },
+    {
+      "slug": "ftb-skies",
+      "name": "FTB Skies",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/ftb-skies"
+    },
+    {
+      "slug": "tape-37",
+      "name": "TAPE_37",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/tape-37"
+    },
+    {
+      "slug": "pokemon-legacy-cobblemon",
+      "name": "Pokemon Legacy - Cobblemon",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/pokemon-legacy-cobblemon"
+    },
+    {
+      "slug": "terrafirmaadventure",
+      "name": "TerraFirmaAdventure",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/terrafirmaadventure"
+    },
+    {
+      "slug": "create-the-brass-concerto",
+      "name": "Create: The Brass Concerto",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/create-the-brass-concerto"
+    },
+    {
+      "slug": "create-aeronautica",
+      "name": "Create Aeronautica",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/create-aeronautica"
+    },
+    {
+      "slug": "vagrant-saga",
+      "name": "Vagrant Saga - RPG Survival Adventure",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/vagrant-saga"
+    },
+    {
+      "slug": "scales-and-skies",
+      "name": "Isle of Berk (Scales and Skies)",
+      "loader": "forge",
+      "mcVersion": "1.18.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/scales-and-skies"
+    },
+    {
+      "slug": "create-evolution-renewed",
+      "name": "Create Evolution - With Quests!",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/create-evolution-renewed"
+    },
+    {
+      "slug": "modified-cobblemon-overclocked",
+      "name": "[MODIFIED] Cobblemon: OVERCLOCKED!",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/modified-cobblemon-overclocked"
+    },
+    {
+      "slug": "better-realism-mc",
+      "name": "Better Realism MC",
+      "loader": "fabric",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/better-realism-mc"
+    },
+    {
+      "slug": "just-create-smp-2",
+      "name": "Just Create SMP 2",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/just-create-smp-2"
+    },
+    {
+      "slug": "jurassic-terror",
+      "name": "Jurassic Terror",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/jurassic-terror"
+    },
+    {
+      "slug": "farming-experience",
+      "name": "Farming Experience",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/farming-experience"
+    },
+    {
+      "slug": "mahou-tsukai-packed",
+      "name": "Mahou Tsukai Packed",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/mahou-tsukai-packed"
+    },
+    {
+      "slug": "tacz-guns-customs",
+      "name": "[TaCZ] Guns & Customs",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/tacz-guns-customs"
+    },
+    {
+      "slug": "technical-electrical",
+      "name": "Technical Electrical",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/technical-electrical"
+    },
+    {
+      "slug": "calamity-rpg-iii-wounds-of-the-world",
+      "name": "Calamity RPG III: Wounds of the World",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/calamity-rpg-iii-wounds-of-the-world"
+    },
+    {
+      "slug": "create-colonies-aeronautics",
+      "name": "Create Colonies - AERONAUTICS",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/create-colonies-aeronautics"
+    },
+    {
+      "slug": "enigmatic-skies",
+      "name": "Enigmatic Skies",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/enigmatic-skies"
+    },
+    {
+      "slug": "chernobyl-forge-labs",
+      "name": "Chernobyl - Forge Labs",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/chernobyl-forge-labs"
+    },
+    {
+      "slug": "epic-jujutsu",
+      "name": "Epic Jujutsu",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/epic-jujutsu"
+    },
+    {
+      "slug": "mekanism-automation",
+      "name": "Mekanism: Automation",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/mekanism-automation"
+    },
+    {
+      "slug": "cozy-mizuno-minecraft",
+      "name": "A Cozy Mizuno World",
+      "loader": "fabric",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 4,
+      "url": "https://coalhosting.com/modpacks/cozy-mizuno-minecraft"
+    },
+    {
+      "slug": "wankil-crazy-lucky-world-invasion",
+      "name": "WANKIL CRAZY: Lucky World Invasion",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 4,
+      "url": "https://coalhosting.com/modpacks/wankil-crazy-lucky-world-invasion"
+    },
+    {
+      "slug": "the-fool",
+      "name": "The Fool",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/the-fool"
+    },
+    {
+      "slug": "after-the-fallout",
+      "name": "After The Fallout",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/after-the-fallout"
+    },
+    {
+      "slug": "wt-endless-sky-adventures",
+      "name": "WT Endless Sky Adventures - Skyblock Edition",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/wt-endless-sky-adventures"
+    },
+    {
+      "slug": "jaffa-factory-2-replica",
+      "name": "Jaffa Factory 2 (Replica)",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/jaffa-factory-2-replica"
+    },
+    {
+      "slug": "swequestrian-starter-pack",
+      "name": "SWEquestrian Starter Pack",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 4,
+      "url": "https://coalhosting.com/modpacks/swequestrian-starter-pack"
+    },
+    {
+      "slug": "izakjis-new-beginnings",
+      "name": "Izakji's New Beginnings",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 4,
+      "url": "https://coalhosting.com/modpacks/izakjis-new-beginnings"
+    },
+    {
+      "slug": "digimon-redux",
+      "name": "Digimon Redux",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/digimon-redux"
+    },
+    {
+      "slug": "the-adventure-of-valkyriens",
+      "name": "The Adventure of Valkyriens",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/the-adventure-of-valkyriens"
+    },
+    {
+      "slug": "wizard-lovernite",
+      "name": "Wizard Lovernite",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/wizard-lovernite"
+    },
+    {
+      "slug": "hexxit-revived",
+      "name": "Hexxit Revived",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/hexxit-revived"
+    },
+    {
+      "slug": "the-wither-storms-devastation",
+      "name": "The Wither Storm's Devastation",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/the-wither-storms-devastation"
+    },
+    {
+      "slug": "attack-on-titan-final-stand",
+      "name": "Attack On Titan Final Stand",
+      "loader": "fabric",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/attack-on-titan-final-stand"
+    },
+    {
+      "slug": "security-point",
+      "name": "Security Point",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/security-point"
+    },
+    {
+      "slug": "jojos-bizarre-fantasy-world",
+      "name": "Jojo's Bizarre Fantasy World",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/jojos-bizarre-fantasy-world"
+    },
+    {
+      "slug": "fallen-realms",
+      "name": "Fallen Realms",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/fallen-realms"
+    },
+    {
+      "slug": "ampz-1-21",
+      "name": "Ampz (Voltz for 1.21)",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/ampz-1-21"
+    },
+    {
+      "slug": "e-a-l-cozy-farming-pack",
+      "name": "E.A.L Cozy Farming Pack",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 4,
+      "url": "https://coalhosting.com/modpacks/e-a-l-cozy-farming-pack"
+    },
+    {
+      "slug": "spellnomia",
+      "name": "Spellnomia",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/spellnomia"
+    },
+    {
+      "slug": "primal-apocalypse",
+      "name": "Primal Apocalypse",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/primal-apocalypse"
+    },
+    {
+      "slug": "city-life-lumina-city",
+      "name": "City Life: Lumina City",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/city-life-lumina-city"
+    },
+    {
+      "slug": "invincible-protocol",
+      "name": "Invincible Protocol",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/invincible-protocol"
+    },
+    {
+      "slug": "something-is-wrong",
+      "name": "Something Is Wrong",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 4,
+      "url": "https://coalhosting.com/modpacks/something-is-wrong"
+    },
+    {
+      "slug": "after-the-silence-ghostlyy",
+      "name": "After The Silence",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/after-the-silence-ghostlyy"
+    },
+    {
+      "slug": "echoes-of-nostalgia-expert",
+      "name": "Echoes of Nostalgia - Expert",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/echoes-of-nostalgia-expert"
+    },
+    {
+      "slug": "medival-magic-tech",
+      "name": "Medival, Magic & Tech",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/medival-magic-tech"
+    },
+    {
+      "slug": "spacepotato-backrooms-revamped",
+      "name": "SpacePotato Backrooms Revamped",
+      "loader": "fabric",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/spacepotato-backrooms-revamped"
+    },
+    {
+      "slug": "the-invasion-forge",
+      "name": "The Invasion",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/the-invasion-forge"
+    },
+    {
+      "slug": "medieval-horizons-distant-horizons",
+      "name": "Medieval Horizons",
+      "loader": "fabric",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/medieval-horizons-distant-horizons"
+    },
+    {
+      "slug": "analog-horror-the-horror",
+      "name": "Analog Horror: The Horror",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 4,
+      "url": "https://coalhosting.com/modpacks/analog-horror-the-horror"
+    },
+    {
+      "slug": "ars-eclectica",
+      "name": "Ars Eclectica",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/ars-eclectica"
+    },
+    {
+      "slug": "create-live-7",
+      "name": "Create Live 7",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/create-live-7"
+    },
+    {
+      "slug": "crazytown-season-3",
+      "name": "CrazyTown Season 3",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/crazytown-season-3"
+    },
+    {
+      "slug": "cosmic-frontiers",
+      "name": "Cosmic Frontiers",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/cosmic-frontiers"
+    },
+    {
+      "slug": "ftb-skies-expert",
+      "name": "FTB Skies Expert",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/ftb-skies-expert"
+    },
+    {
+      "slug": "technomagic-4",
+      "name": "TechnoMagic 4",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 7,
+      "url": "https://coalhosting.com/modpacks/technomagic-4"
+    },
+    {
+      "slug": "miraculous-minecraft",
+      "name": "Miraculous: Minecraft",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/miraculous-minecraft"
+    },
+    {
+      "slug": "all-of-create-fabric",
+      "name": "All of Create Fabric",
+      "loader": "fabric",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/all-of-create-fabric"
+    },
+    {
+      "slug": "the-man-from-the-fog-stalker",
+      "name": "The Man From The Fog",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/the-man-from-the-fog-stalker"
+    },
+    {
+      "slug": "the-ocean-of-subnautica",
+      "name": "The Ocean of Subnautica",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/the-ocean-of-subnautica"
+    },
+    {
+      "slug": "wilderness-survival-forgelabs",
+      "name": "Wilderness Survival - ForgeLabs",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 4,
+      "url": "https://coalhosting.com/modpacks/wilderness-survival-forgelabs"
+    },
+    {
+      "slug": "alaskan-wilderness-forgelabs",
+      "name": "Alaskan Wilderness",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/alaskan-wilderness-forgelabs"
+    },
+    {
+      "slug": "kingdoms-of-the-valley",
+      "name": "Kingdoms of the Valley",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/kingdoms-of-the-valley"
+    },
+    {
+      "slug": "mine-piece-world",
+      "name": "Mine Piece World",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/mine-piece-world"
+    },
+    {
+      "slug": "best-zombie-apocalypse-ultra-realistic",
+      "name": "Best Zombie Apocalypse - Ultra Realistic",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/best-zombie-apocalypse-ultra-realistic"
+    },
+    {
+      "slug": "dnd-craft-forge-labs",
+      "name": "DND-Craft - Forge Labs",
+      "loader": "forge",
+      "mcVersion": "1.18.2",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/dnd-craft-forge-labs"
+    },
+    {
+      "slug": "slime-throne",
+      "name": "Slime Throne (Tensura)",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/slime-throne"
+    },
+    {
+      "slug": "kzn-smp",
+      "name": "KZN SMP",
+      "loader": "fabric",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/kzn-smp"
+    },
+    {
+      "slug": "better-fantasy-magic-rpg",
+      "name": "Better Fantasy - Magic RPG Adventure",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/better-fantasy-magic-rpg"
+    },
+    {
+      "slug": "transformersmc",
+      "name": "TransformersMC",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/transformersmc"
+    },
+    {
+      "slug": "create-comes-alive",
+      "name": "Create Comes Alive",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 5,
+      "url": "https://coalhosting.com/modpacks/create-comes-alive"
+    },
+    {
+      "slug": "whispers-from-below",
+      "name": "Whispers From Below",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 4,
+      "url": "https://coalhosting.com/modpacks/whispers-from-below"
+    },
+    {
+      "slug": "evil-hunter-twixxel-stalker",
+      "name": "Evil Hunter & Twixxel's Stalker",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 4,
+      "url": "https://coalhosting.com/modpacks/evil-hunter-twixxel-stalker"
+    },
+    {
+      "slug": "horror-into-the-backrooms",
+      "name": "HORROR - Into The Backrooms",
+      "loader": "fabric",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/horror-into-the-backrooms"
+    },
+    {
+      "slug": "fabulously-optimized",
+      "name": "Fabulously Optimized",
+      "loader": "fabric",
+      "mcVersion": "26.1.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/fabulously-optimized"
+    },
+    {
+      "slug": "cobblemon-smp",
+      "name": "Cobblemon SMP",
+      "loader": "fabric",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/cobblemon-smp"
+    },
+    {
+      "slug": "all-the-mons",
+      "name": "All the Mons (ATMons)",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 12,
+      "url": "https://coalhosting.com/modpacks/all-the-mons"
+    },
+    {
+      "slug": "isle-of-berk",
+      "name": "Isle of Berk",
+      "loader": "forge",
+      "mcVersion": "1.18.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/isle-of-berk"
+    },
+    {
+      "slug": "biohazard-project-genesis",
+      "name": "Biohazard: Project Genesis",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 10,
+      "url": "https://coalhosting.com/modpacks/biohazard-project-genesis"
+    },
+    {
+      "slug": "lucky-world-invasion",
+      "name": "Lucky World Invasion",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/lucky-world-invasion"
+    },
+    {
+      "slug": "all-of-create",
+      "name": "All of Create",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/all-of-create"
+    },
+    {
+      "slug": "veritycraft",
+      "name": "VerityCraft",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/veritycraft"
+    },
+    {
+      "slug": "cozy-zen",
+      "name": "Cozy Zen",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/cozy-zen"
+    },
+    {
+      "slug": "better-oneblock",
+      "name": "Better OneBlock",
+      "loader": "fabric",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/better-oneblock"
+    },
+    {
+      "slug": "create-ultimate-selection-2",
+      "name": "Create Ultimate Selection 2",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/create-ultimate-selection-2"
+    },
+    {
+      "slug": "endless-horror",
+      "name": "Endless Horror",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/endless-horror"
+    },
+    {
+      "slug": "tacz-timeless-classics-zero",
+      "name": "[TaCZ] Timeless and Classics Zero Guns + addons",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/tacz-timeless-classics-zero"
+    },
+    {
+      "slug": "all-of-create-aeronautics",
+      "name": "All of Create Aeronautics",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/all-of-create-aeronautics"
+    },
+    {
+      "slug": "veritypack",
+      "name": "VerityPack",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/veritypack"
+    },
+    {
+      "slug": "horror-one-block",
+      "name": "HORROR - One Block",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/horror-one-block"
+    },
+    {
+      "slug": "zombie-invade-100-days",
+      "name": "Zombie Invade 100 Days",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 12,
+      "url": "https://coalhosting.com/modpacks/zombie-invade-100-days"
+    },
+    {
+      "slug": "battlearmorytacz",
+      "name": "BattleArmory TACZ",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/battlearmorytacz"
+    },
+    {
+      "slug": "vanilla-perfected",
+      "name": "Vanilla Perfected",
+      "loader": "fabric",
+      "mcVersion": "26.1.2",
+      "recommendedRamGb": 4,
+      "url": "https://coalhosting.com/modpacks/vanilla-perfected"
+    },
+    {
+      "slug": "slimes-adventure",
+      "name": "Slimes Adventure",
+      "loader": "fabric",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/slimes-adventure"
+    },
+    {
+      "slug": "cobblemondelta",
+      "name": "Cobblemon Delta",
+      "loader": "fabric",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 4,
+      "url": "https://coalhosting.com/modpacks/cobblemondelta"
+    },
+    {
+      "slug": "aged",
+      "name": "Aged",
+      "loader": "fabric",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/aged"
+    },
+    {
+      "slug": "create_plus",
+      "name": "Create+",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 4,
+      "url": "https://coalhosting.com/modpacks/create_plus"
+    },
+    {
+      "slug": "pokemon-elysium",
+      "name": "Pokemon Elysium",
+      "loader": "fabric",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/pokemon-elysium"
+    },
+    {
+      "slug": "ardacraft",
+      "name": "ArdaCraft",
+      "loader": "fabric",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/ardacraft"
+    },
+    {
+      "slug": "landscapes-reimagined-genesis",
+      "name": "Landscapes Reimagined Genesis",
+      "loader": "fabric",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 4,
+      "url": "https://coalhosting.com/modpacks/landscapes-reimagined-genesis"
+    },
+    {
+      "slug": "realisticcraft",
+      "name": "RealisticCraft",
+      "loader": "fabric",
+      "mcVersion": "1.19",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/realisticcraft"
+    },
+    {
+      "slug": "backroomsff",
+      "name": "Backrooms: Found Footage",
+      "loader": "fabric",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/backroomsff"
+    },
+    {
+      "slug": "the-horrors-in-the-fog",
+      "name": "The Horrors in the Fog",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 4,
+      "url": "https://coalhosting.com/modpacks/the-horrors-in-the-fog"
+    },
+    {
+      "slug": "parasites-reloaded",
+      "name": "Parasites: Reloaded",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/parasites-reloaded"
+    },
+    {
+      "slug": "dwellers-modpack",
+      "name": "THE DWELLERS",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/dwellers-modpack"
+    },
+    {
+      "slug": "cobblemon-neoforge",
+      "name": "Cobblemon Official [NeoForge]",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 4,
+      "url": "https://coalhosting.com/modpacks/cobblemon-neoforge"
+    },
+    {
+      "slug": "skyblock-plus",
+      "name": "SkyBlock Plus",
+      "loader": "fabric",
+      "mcVersion": "26.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/skyblock-plus"
+    },
+    {
+      "slug": "one-block-horror-dweller",
+      "name": "One Block Horror",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/one-block-horror-dweller"
+    },
+    {
+      "slug": "blockfront-mod-pack",
+      "name": "BlockFront",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/blockfront-mod-pack"
+    },
+    {
+      "slug": "heropack-verse-fiskheroes-server",
+      "name": "HeroPack-Verse SuperHeroes",
+      "loader": "forge",
+      "mcVersion": "1.7.10",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/heropack-verse-fiskheroes-server"
+    },
+    {
+      "slug": "rl-craft",
+      "name": "Rising Legends (RLCraft for modern MC)",
+      "loader": "fabric",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/rl-craft"
+    },
+    {
+      "slug": "wither-storm-enhanced",
+      "name": "Wither Storm Enhanced",
+      "loader": "neoforge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/wither-storm-enhanced"
+    },
+    {
+      "slug": "omnicraft-modpack",
+      "name": "Ben 10 | Omnicraft",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/omnicraft-modpack"
+    },
+    {
+      "slug": "guns-cars-and-morph",
+      "name": "Guns, Cars and Morph",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/guns-cars-and-morph"
+    },
+    {
+      "slug": "minehattan-project",
+      "name": "The Minehattan Project",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/minehattan-project"
+    },
+    {
+      "slug": "cobblemon-ori-starlight",
+      "name": "Cobblemon Ori Starlight",
+      "loader": "fabric",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/cobblemon-ori-starlight"
+    },
+    {
+      "slug": "create-explore-ce",
+      "name": "Create & Explore (C&E)",
+      "loader": "fabric",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/create-explore-ce"
+    },
+    {
+      "slug": "create-ultimate",
+      "name": "Create Ultimate",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/create-ultimate"
+    },
+    {
+      "slug": "100-days-stranded-in-a-container",
+      "name": "100 Days Stranded in a Container",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/100-days-stranded-in-a-container"
+    },
+    {
+      "slug": "spacecraft",
+      "name": "Space Craft (Galacticraft)",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/spacecraft"
+    },
+    {
+      "slug": "hermitcraft",
+      "name": "Hermitcraft Server Pack",
+      "loader": "fabric",
+      "mcVersion": "26.2",
+      "recommendedRamGb": 4,
+      "url": "https://coalhosting.com/modpacks/hermitcraft"
+    },
+    {
+      "slug": "immersed-with-shaders",
+      "name": "Immersed With Shaders",
+      "loader": "fabric",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/immersed-with-shaders"
+    },
+    {
+      "slug": "zeefski-jujutsu-kaisen-craft",
+      "name": "Zeefski Jujutsu Kaisen Craft",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/zeefski-jujutsu-kaisen-craft"
+    },
+    {
+      "slug": "forever-stranded",
+      "name": "Forever Stranded",
+      "loader": "forge",
+      "mcVersion": "1.10.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/forever-stranded"
+    },
+    {
+      "slug": "zombiemania-a-modern-zombie-apocalypse",
+      "name": "ZOMBIEMANIA - A Modern Zombie Apocalypse",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 12,
+      "url": "https://coalhosting.com/modpacks/zombiemania-a-modern-zombie-apocalypse"
+    },
+    {
+      "slug": "linggango",
+      "name": "Linggango",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/linggango"
+    },
+    {
+      "slug": "cisco-s-fantasy-medieval-rpg-dragonfyre",
+      "name": "Cisco's Fantasy Medieval RPG [Dragonfyre]",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/cisco-s-fantasy-medieval-rpg-dragonfyre"
+    },
+    {
+      "slug": "all-the-mods-10-aeronautics-atm10a",
+      "name": "All the Mods 10 Aeronautics ATM10A",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 12,
+      "url": "https://coalhosting.com/modpacks/all-the-mods-10-aeronautics-atm10a"
+    },
+    {
+      "slug": "one-block-horror",
+      "name": "One Block Horror",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/one-block-horror"
+    },
+    {
+      "slug": "cobblemon-gg-1-cobblemon-experience-game",
+      "name": "Cobblemon.gg - #1 Cobblemon Experience",
+      "loader": "fabric",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/cobblemon-gg-1-cobblemon-experience-game"
+    },
+    {
+      "slug": "ascendra",
+      "name": "Ascendra",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/ascendra"
+    },
+    {
+      "slug": "just-create-smp",
+      "name": "Just Create SMP",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/just-create-smp"
+    },
+    {
+      "slug": "one-lucky-block-skyblock-oneblock-with-d",
+      "name": "One Lucky Block - Skyblock / OneBlock with Dimensions",
+      "loader": "fabric",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/one-lucky-block-skyblock-oneblock-with-d"
+    },
+    {
+      "slug": "ftb-skies-2-aero",
+      "name": "FTB Skies 2 Aero",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/ftb-skies-2-aero"
+    },
+    {
+      "slug": "twixxel-s-stalkers",
+      "name": "Twixxel's Stalkers",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/twixxel-s-stalkers"
+    },
+    {
+      "slug": "tensura-neo-otherworld",
+      "name": "Tensura Neo Otherworld",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/tensura-neo-otherworld"
+    },
+    {
+      "slug": "abyssal-ascent",
+      "name": "Abyssal Ascent",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/abyssal-ascent"
+    },
+    {
+      "slug": "modded-oneblock",
+      "name": "Modded OneBlock",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/modded-oneblock"
+    },
+    {
+      "slug": "zombiecraft-zombie-apocalypse",
+      "name": "ZombieCraft: Zombie Apocalypse",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/zombiecraft-zombie-apocalypse"
+    },
+    {
+      "slug": "official-tensura-reincarnated-survival-s",
+      "name": "Official Tensura: Reincarnated Survival Server",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/official-tensura-reincarnated-survival-s"
+    },
+    {
+      "slug": "keo-rpg-optimized",
+      "name": "KEO RPG optimized",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/keo-rpg-optimized"
+    },
+    {
+      "slug": "diosesmon-official-pro",
+      "name": "Diosesmon Official PRO",
+      "loader": "fabric",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/diosesmon-official-pro"
+    },
+    {
+      "slug": "superheroes-marvel-rpg-ironman-spiderman",
+      "name": "SuperHeroes Marvel RPG - IronMan, Spiderman...",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/superheroes-marvel-rpg-ironman-spiderman"
+    },
+    {
+      "slug": "create-aeronautics-skybound-create-aeron",
+      "name": "Create Aeronautics - Skybound",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/create-aeronautics-skybound-create-aeron"
+    },
+    {
+      "slug": "the-notjen-pack",
+      "name": "The NotJen Pack",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/the-notjen-pack"
+    },
+    {
+      "slug": "neotech-reborn",
+      "name": "NeoTech Reborn",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 10,
+      "url": "https://coalhosting.com/modpacks/neotech-reborn"
+    },
+    {
+      "slug": "tensura-evolutions",
+      "name": "Tensura Evolutions",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/tensura-evolutions"
+    },
+    {
+      "slug": "gt-new-horizons",
+      "name": "GT New Horizons",
+      "loader": "forge",
+      "mcVersion": "1.7.10",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/gt-new-horizons"
+    },
+    {
+      "slug": "keo-optimized",
+      "name": "Keo Optimized",
+      "loader": "fabric",
+      "mcVersion": "26.3",
+      "recommendedRamGb": 4,
+      "url": "https://coalhosting.com/modpacks/keo-optimized"
+    },
+    {
+      "slug": "create-new-world-locked-progression",
+      "name": "Create: New World | A Locked Progression Experience",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 10,
+      "url": "https://coalhosting.com/modpacks/create-new-world-locked-progression"
+    },
+    {
+      "slug": "techrevolution",
+      "name": "TechRevolution",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/techrevolution"
+    },
+    {
+      "slug": "vampires-strike-back",
+      "name": "Vampires Strike Back",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/vampires-strike-back"
+    },
+    {
+      "slug": "project-infinity",
+      "name": "Project Infinity",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/project-infinity"
+    },
+    {
+      "slug": "ftb-evolution-2",
+      "name": "FTB Evolution 2",
+      "loader": "neoforge",
+      "mcVersion": "26.1.2",
+      "recommendedRamGb": 12,
+      "url": "https://coalhosting.com/modpacks/ftb-evolution-2"
+    },
+    {
+      "slug": "mystic-horizons-ii",
+      "name": "Mystic Horizons II",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 10,
+      "url": "https://coalhosting.com/modpacks/mystic-horizons-ii"
+    },
+    {
+      "slug": "better-mc-bmc6",
+      "name": "Better MC [BMC6]",
+      "loader": "neoforge",
+      "mcVersion": "26.1.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/better-mc-bmc6"
+    },
+    {
+      "slug": "create-stellar",
+      "name": "Create Stellar",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/create-stellar"
+    },
+    {
+      "slug": "monumental-experience-in-the-sky",
+      "name": "Monumental Experience - In the Sky",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/monumental-experience-in-the-sky"
+    },
+    {
+      "slug": "farmopolis",
+      "name": "Farmopolis",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/farmopolis"
+    },
+    {
+      "slug": "skyopolis-evolved",
+      "name": "Skyopolis: Evolved",
+      "loader": "neoforge",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/skyopolis-evolved"
+    },
+    {
+      "slug": "path-of-the-ascended",
+      "name": "Path of the Ascended",
+      "loader": "fabric",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/path-of-the-ascended"
+    },
+    {
+      "slug": "naruto-legacy-of-the-shinobi",
+      "name": "Naruto Legacy of the Shinobi (Ninshu Origins)",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/naruto-legacy-of-the-shinobi"
+    },
+    {
+      "slug": "tensura-rise-of-tempest",
+      "name": "Tensura Rise of Tempest (Tensura Reincarnated)",
+      "loader": "forge",
+      "mcVersion": "1.19.2",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/tensura-rise-of-tempest"
+    },
+    {
+      "slug": "caveopolis-2",
+      "name": "Caveopolis 2",
+      "loader": "neoforge",
+      "mcVersion": "26.1.2",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/caveopolis-2"
+    },
+    {
+      "slug": "from-the-fog-reimagined",
+      "name": "From the Fog Reimagined",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/from-the-fog-reimagined"
+    },
+    {
+      "slug": "attack-on-titan-awakening-of-the-titans",
+      "name": "Attack On Titan - Awakening Of The Titans",
+      "loader": "fabric",
+      "mcVersion": "1.21.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/attack-on-titan-awakening-of-the-titans"
+    },
+    {
+      "slug": "mystic-horizons-2",
+      "name": "Mystic Horizons II",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 8,
+      "url": "https://coalhosting.com/modpacks/mystic-horizons-2"
+    },
+    {
+      "slug": "orespawn-adventuree",
+      "name": "OreSpawn Adventuree",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/orespawn-adventuree"
+    },
+    {
+      "slug": "ocean-outlast",
+      "name": "Ocean Outlast",
+      "loader": "forge",
+      "mcVersion": "1.12.2",
+      "recommendedRamGb": 10,
+      "url": "https://coalhosting.com/modpacks/ocean-outlast"
+    },
+    {
+      "slug": "dontcry-official",
+      "name": "Dontcry (Official)",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/dontcry-official"
+    },
+    {
+      "slug": "desecrated-flesh-and-blood",
+      "name": "Desecrated - Flesh and Blood",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/desecrated-flesh-and-blood"
+    },
+    {
+      "slug": "verity-world-ai-horror-adventure",
+      "name": "Verity World - AI Horror Adventure with Verity",
+      "loader": "forge",
+      "mcVersion": "1.20.1",
+      "recommendedRamGb": 6,
+      "url": "https://coalhosting.com/modpacks/verity-world-ai-horror-adventure"
+    }
+  ]
+}
